@@ -1,3 +1,5 @@
+<img alt="Gatsby" src="https://nameless-base-4fa7.monish2-basaniwal.workers.dev/?badge=0" width="200" />
+
 # 🛡️ PettyShields  
 
 Because why just get rejected quietly when you can wear it like a badge of honor?
