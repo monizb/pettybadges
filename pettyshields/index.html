@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y Combinator Badges</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Y Combinator Badges</h1>
+        
+        <div class="badge-gallery" id="badgeGallery">
+            <!-- Badges will be generated here -->
+        </div>
+        
+        <div class="usage-section">
+            <h2>Usage</h2>
+            <p><strong>Single badge:</strong> <code>badge.html?badge=0</code> (0-8)</p>
+            <p><strong>Light mode:</strong> <code>badge.html?light=true</code></p>
+            <p><strong>Combined:</strong> <code>badge.html?badge=1&light=true</code></p>
+            <p><strong>Available badges:</strong></p>
+            <ul id="badgeList">
+                <!-- Badge list will be generated here -->
+            </ul>
+        </div>
+    </div>
+    
+    <script src="badge-generator.js"></script>
+    <script>
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            const badgeGenerator = new BadgeGenerator();
+            badgeGenerator.init();
+        });
+    </script>
+</body>
+</html>
